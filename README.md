@@ -48,7 +48,7 @@ O sistema, desenvolvido em <b>Python</b> e <b>Node.js</b>, analisa o histórico 
 
 <h4 align="left">💻 Linguagens</h4>
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=java,cs,py,js,ts,c,php" height="40" />
+  <img src="https://skillicons.dev/icons?i=cs,java,py,js,ts,c,php" height="40" />
 </div>
 
 <h4 align="left">🌐 Desenvolvimento Web</h4>
@@ -73,7 +73,7 @@ O sistema, desenvolvido em <b>Python</b> e <b>Node.js</b>, analisa o histórico 
 
 <h4 align="left">🧑‍💻 IDEs e Editores</h4>
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=eclipse,vscode,visualstudio,pycharm,phpstorm,idea" height="40" />
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,pycharm,phpstorm,idea,eclipse" height="40" />
 </div>
 
 <h4 align="left">🎨 Design e Prototipagem</h4>
