@@ -1,11 +1,12 @@
 <h2 align="center">Olá! Sou Pedro Vasconcelos 👋</h2>
 
 <p align="center">
-  <b>Data Analyst | Data Engineering Student</b><br>
-  <i>Transformando dados brutos em inteligência competitiva e soluções robustas.</i>
+  <b>Junior Data Engineer</b><br>
+  <i>Construindo pipelines de dados escaláveis e arquiteturas Lakehouse em ambiente produtivo.</i>
 </p>
+
 <br>
-<br>
+
 <p align="center">
   <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Coding GIF" />
 </p>
@@ -22,7 +23,7 @@
         <sub>E-mail</sub>
       </td>
       <td align="center" width="200" style="padding: 10px;">
-        <a href="https://www.linkedin.com/in/pedro-henrique-vasconcelos-3a6b80259/" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.linkedin.com/in/pedro-henrique-vasconcelos/" target="_blank" rel="noopener noreferrer">
           <img src="https://skillicons.dev/icons?i=linkedin" height="35" alt="LinkedIn logo" />
         </a><br>
         <sub>LinkedIn</sub>
@@ -35,23 +36,27 @@
 
 ## 👨‍💻 Sobre mim
 
-Estou finalizando minha graduação em **Sistemas de Informação** (Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais) e atuo na interseção entre  **Business Intelligence** e **Engenharia de Dados**.
+Sou **Junior Data Engineer** em formação final em **Sistemas de Informação** pelo Instituto Federal do Sudeste de Minas Gerais, com experiência prática em **pipelines de dados corporativos, arquitetura Lakehouse e modelagem dimensional**.
 
-Minha trajetória começou no desenvolvimento **Fullstack (.NET / C#)**, o que me deu uma base sólida em **arquitetura de software, modelagem e otimização de bancos de dados**, hoje aplicada na construção de **pipelines e soluções analíticas escaláveis**.
+Atualmente atuo na **Mercedes-Benz do Brasil** no desenvolvimento de fluxos de ingestão, transformação e modelagem de dados para processos industriais e financeiros críticos.
+
+Minha base em **Desenvolvimento Backend (.NET / C#)** fortaleceu minha atuação em **engenharia de dados**, especialmente em:
+
+- Arquitetura de dados  
+- Performance em SQL  
+- Qualidade e governança de dados  
 
 ### 💼 Experiência Atual
-**Analista de BI & Dados — Mercedes-Benz do Brasil**
-- Arquitetura de dashboards financeiros e operacionais  
-- Scripts em **Python** para parsing de dados não estruturados e automação de ETL  
-- Otimização de processos com **Power Automate** e integração com sistemas legados (SAP)
+**Data Engineer Intern — Mercedes-Benz do Brasil**
+- Desenvolvimento de pipelines de ETL em **Python, SQL e Spark**
+- Modelagem dimensional (**Star Schema**) para Data Warehouse
+- Automação de integrações com **SAP** e orquestração no **Microsoft Fabric**
+- Foco em confiabilidade, performance e escalabilidade de dados
 
 ### 🎓 Pesquisa & TCC — *EchoBreaker*
-- Projeto focado em **Mineração de Dados** e mitigação de **bolhas informacionais**
-- Pipeline de ingestão com **yt-dlp**
-- Aplicação de **Entropia de Shannon** para análise estatística de diversidade de conteúdo
-
-### ⚡ Curiosidades
-Apaixonado por *World of Warcraft*, *O Senhor dos Anéis* e cultura pop.
+- Pipeline analítico em **Python** para ingestão e processamento de dados do YouTube  
+- Aplicação de **Entropia de Shannon** para análise de diversidade informacional  
+- Projeto apresentado em evento científico (SESCITEC)
 
 ---
 
@@ -59,31 +64,22 @@ Apaixonado por *World of Warcraft*, *O Senhor dos Anéis* e cultura pop.
 
 | Projeto | Stack Principal | Descrição |
 |-------|----------------|-----------|
-| **EchoBreaker (TCC)** | Python · Pandas · Flask · React | Mineração de dados do YouTube e cálculo de entropia para romper bolhas de filtro. |
-| **Hemeroteca Digital** | PHP · Laravel · SQL | Arquitetura de recuperação para acervo histórico massivo (jornais séc. XIX), com foco em performance de busca. |
-| **Data Engineering Pipeline** | Docker · Spark · MinIO | Pipeline End-to-End simulando um ambiente de Big Data produtivo *(em construção)*. |
+| **Azeroth Data Platform** | PySpark · Dagster · MinIO · PostgreSQL | Plataforma autoral de engenharia de dados com arquitetura Lakehouse (Bronze/Silver/Gold), ingestão via API e foco em governança e escalabilidade. |
+| **End-to-End Data Engineering Pipeline** | Docker · Spark · MinIO · PostgreSQL | Pipeline batch simulando ambiente produtivo de Data Lakehouse com modelagem dimensional em Star Schema. |
+| **EchoBreaker (TCC)** | Python · Pandas · yt-dlp | Mineração de dados do YouTube com métricas estatísticas para análise de bolhas informacionais. |
 
 ---
 
-## 🛠️ Stack Tecnológico
+## 🛠️ Stack Tecnológico (Foco em Engenharia de Dados)
 
-### 📊 Dados, BI & Analytics (Foco Principal)
 <p>
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,docker,azure" height="40" />
+  <img src="https://skillicons.dev/icons?i=python,postgres,docker,azure,git" height="40" />
 </p>
+
 <i>
-SQL (T-SQL / Tuning) · PySpark · ETL / ELT · Power BI (DAX) · Modelagem Dimensional
+Python · PySpark · SQL (T-SQL / PostgreSQL) · ETL / ELT · Data Warehousing ·  
+Arquitetura Lakehouse · Modelagem Dimensional · Dagster · Power BI
 </i>
-
-### 💻 Engenharia de Software & Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,git,postman,vscode" height="40" />
-</p>
-
-### 🌐 Frontend & Web
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,html,css" height="40" />
-</p>
 
 ---
 
@@ -91,6 +87,4 @@ SQL (T-SQL / Tuning) · PySpark · ETL / ELT · Power BI (DAX) · Modelagem Dime
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=ppedro-vasco&theme=dark&hide_border=false&border_radius=5" height="220" alt="GitHub Streak Stats" />
-  <br>
-
 </div>
