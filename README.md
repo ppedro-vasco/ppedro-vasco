@@ -1,7 +1,7 @@
 <h2 align="center">Olá! Sou Pedro Vasconcelos 👋</h2>
 
 <p align="center">
-  <b>Junior Data Engineer</b><br>
+  <b>Pleno Data Engineer</b><br>
   <i>Construindo pipelines de dados escaláveis e arquiteturas Lakehouse em ambiente produtivo.</i>
 </p>
 
